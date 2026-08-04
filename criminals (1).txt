@@ -1,0 +1,3 @@
+1|Ram|31|o|murder|08-08-2026|1|murderer
+2|hari|34|male|theif|06-07-2025|2|Is in Kritipur Jail
+3|shyam|56|Male|rape|13-02-2026|Released|No comment
